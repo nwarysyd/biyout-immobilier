@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+.zcode-site/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment (secrets — never commit)
+.env
+.env*.local
+
+# Logs
+*.log
+dev.log
+server.log
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Prisma / DB
+db/*.db
+db/*.sqlite
+
+# Sandbox-specific
+.zscripts/
+examples/
+agent-ctx/

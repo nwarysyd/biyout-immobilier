@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" fill="none">
+  <!-- House icon -->
+  <g transform="translate(8, 8)">
+    <!-- Roof -->
+    <path d="M22 4L2 22H7V38H37V22H42L22 4Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Door -->
+    <rect x="17" y="26" width="10" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+    <!-- Window -->
+    <rect x="6" y="22" width="7" height="7" rx="0.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <line x1="9.5" y1="22" x2="9.5" y2="29" stroke="currentColor" stroke-width="1.5"/>
+    <line x1="6" y1="25.5" x2="13" y2="25.5" stroke="currentColor" stroke-width="1.5"/>
+    <!-- Chimney -->
+    <rect x="30" y="10" width="5" height="10" rx="0.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  </g>
+</svg>
